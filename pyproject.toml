@@ -11,13 +11,13 @@ license = "MIT"
 requires-python = ">=3.14,<3.15"
 dependencies = [
     "oarepo>=15.0.0b10.dev0,<16",
-    "oarepo-runtime>=9.0.0a1,<10.0.0",
+    "oarepo-runtime>=9.0.0,<10.0.0",
     "clamd==1.0.2"
 ]
 
 [project.optional-dependencies]
 tests = [
-    "oarepo[tests]>=15.0.0b10.dev0,<16",
+    "pytest-oarepo>=8.0.1,<9.0.0"
 ]
 
 [project.entry-points."invenio_base.api_apps"]
